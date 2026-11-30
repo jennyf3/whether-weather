@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Whether Weather</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/logo.png">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css">
+</head>
+<body>
+
+    <div class="columns is-vcentered mb-0">
+
+        <div class="column is-4">
+            <img src="/images/logo.png" alt="logo">
+        </div>
+
+        <div class="column is-4 has-text-centered">
+            <h1 class="title is-1">Berlin</h1>
+            <p class="title is-4">Today</p>
+        </div>
+
+        <div class="column is-4">
+            <div class="box has-background-black has-text-centered">
+                <p class="title is-4 has-text-white">Right Now</p>
+
+                <div class="columns">
+                    <div class="column">
+                        <p class="title has-text-white">11°C</p>
+                    </div>
+
+                    <div class="column">
+                        <p class="title has-text-white">10 km/h</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="columns is-vcentered is-centered mb-0">
+
+        <div class="column is-3">
+            <figure class="image is-256x256">
+                <img
+                    src="https://images.unsplash.com/vector-1756860574489-bad8dbeb8988?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="sun symbol">
+            </figure>
+        </div>
+
+        <div class="column is-3">
+            <div class="box has-background-black has-text-centered">
+                <p class="heading has-text-white">Max Temp</p>
+                <p class="title has-text-white">12°C</p>
+            </div>
+        </div>
+
+        <div class="column is-3">
+            <div class="box has-background-black has-text-centered">
+                <p class="heading has-text-white">Max Wind</p>
+                <p class="title has-text-white">15 km/h</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="columns mb-0">
+        {% set dayOfWeek = "Monday" %}
+        {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757096-0b0f6cc38c31?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
+        {% set minTemp = "6°C" %}
+        {% set maxTemp = "11°C" %}
+
+        {% include "day-of-week.njk" %}
+
+        {% set dayOfWeek = "Tuesday" %}
+        {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
+        {% set minTemp = "7°C" %}
+        {% set maxTemp = "12°C" %}
+
+        {% include "day-of-week.njk" %}
+
+        {% set dayOfWeek = "Wednesday" %}
+        {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
+        {% set minTemp = "9°C" %}
+        {% set maxTemp = "14°C" %}
+
+        {% include "day-of-week.njk" %}
+
+        {% set dayOfWeek = "Thursday" %}
+        {% set weatherSymbol = "https://images.unsplash.com/vector-1776244477660-aa31e99ed117?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
+        {% set minTemp = "6°C" %}
+        {% set maxTemp = "10°C" %}
+
+        {% include "day-of-week.njk" %}
+
+        {% set dayOfWeek = "Friday" %}
+        {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757217-0c5fcbc71353?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "5°C" %}
+        {% set maxTemp = "10°C" %}
+
+        {% include "day-of-week.njk" %}
+
+        {% set dayOfWeek = "Saturday" %}
+        {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757096-0b0f6cc38c31?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
+        {% set minTemp = "4°C" %}
+        {% set maxTemp = "9°C" %}
+
+        {% include "day-of-week.njk" %}
+
+        {% set dayOfWeek = "Sunday" %}
+        {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
+        {% set minTemp = "3" %}
+        {% set maxTemp = "6°C" %}
+
+        {% include "day-of-week.njk" %}
+        
+        
+    </div>
+</body>
+</html>

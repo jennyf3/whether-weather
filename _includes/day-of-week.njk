@@ -1,0 +1,21 @@
+<div class="column">
+    <div class="box has-background-grey-lighter has-text-centered has-text-black">
+        <p class="heading">
+            {{dayOfWeek}}
+        </p>
+        <figure class="image is-48x48 mx-auto">
+            <img
+                class="is-rounded"
+                src="{{ weatherSymbol }}"
+                alt="weather symbol">
+        </figure>
+        <div class="columns">
+            <div class="column">
+                {{minTemp}}
+            </div>
+            <div class="column">
+                {{maxTemp}}
+            </div>
+        </div>
+    </div>
+</div>
