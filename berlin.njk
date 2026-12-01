@@ -12,7 +12,6 @@
 </head>
 <body>
         {% include "nav.njk" %}
-
     <div class="columns is-vcentered mb-0">
 
         <div class="column is-4">
@@ -47,7 +46,7 @@
         <div class="column is-3">
             <figure class="image is-256x256">
                 <img
-                    src="https://images.unsplash.com/vector-1756860574489-bad8dbeb8988?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    src="/images/yellow-sun.png"
                     alt="sun symbol">
             </figure>
         </div>
@@ -70,49 +69,49 @@
 
     <div class="columns mb-0">
         {% set day = "Monday" %}
-        {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757096-0b0f6cc38c31?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
+        {% set weatherSymbol = "/images/cloud.png" %}
         {% set minTemp = "6°C" %}
         {% set maxTemp = "11°C" %}
 
         {% include "day-of-week.njk" %}
 
         {% set day = "Tuesday" %}
-        {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
+        {% set weatherSymbol = "/images/sun.png" %}     
         {% set minTemp = "7°C" %}
         {% set maxTemp = "12°C" %}
 
         {% include "day-of-week.njk" %}
 
         {% set day = "Wednesday" %}
-        {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
+        {% set weatherSymbol = "/images/sun.png" %}     
         {% set minTemp = "9°C" %}
         {% set maxTemp = "14°C" %}
 
         {% include "day-of-week.njk" %}
 
         {% set day = "Thursday" %}
-        {% set weatherSymbol = "https://images.unsplash.com/vector-1776244477660-aa31e99ed117?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
+        {% set weatherSymbol = "/images/wind.png" %}     
         {% set minTemp = "6°C" %}
         {% set maxTemp = "10°C" %}
 
         {% include "day-of-week.njk" %}
 
         {% set day = "Friday" %}
-        {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757217-0c5fcbc71353?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "5°C" %}
+        {% set weatherSymbol = "/images/rain.png" %}     
         {% set maxTemp = "10°C" %}
 
         {% include "day-of-week.njk" %}
 
         {% set day = "Saturday" %}
-        {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757096-0b0f6cc38c31?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
+        {% set weatherSymbol = "/images/cloud.png" %}     
         {% set minTemp = "4°C" %}
         {% set maxTemp = "9°C" %}
 
         {% include "day-of-week.njk" %}
 
         {% set day = "Sunday" %}
-        {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
-        {% set minTemp = "3" %}
+        {% set weatherSymbol = "/images/sun.png" %}     
+        {% set minTemp = "3°C" %}
         {% set maxTemp = "6°C" %}
 
         {% include "day-of-week.njk" %}
