@@ -11,6 +11,22 @@
           href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css">
 </head>
 <body>
+    <nav class="navbar is-expanded has-background-info">
+            <div class="navbar-brand">
+    </div>
+    <div id="navbarMenu" class="navbar-menu">
+        <div class="navbar-menu is-active is-justify-content-center is-gap-8">
+            <a class="navbar-item has-text-white is-size-4 has-text-weight-semibold">
+            Home
+            </a>
+            <a class="navbar-item has-text-white is-size-4 has-text-weight-semibold">
+            Dashboard
+            </a>
+            <a class="navbar-item has-text-white is-size-4 has-text-weight-semibold">
+            Settings
+            </a>
+        </div>
+    </nav>
 
     <div class="columns is-vcentered mb-0">
 
@@ -27,62 +43,51 @@
     </div>
 
     <div class="columns is-centered">
-        <div class="column is-3">
-            {% set title = "Dublin" %}
+            {% set city = "Dublin" %}
             {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
             {% set minTemp = "4°C" %}
             {% set maxTemp = "9°C" %}
 
-            {% include "day-of-week.njk" %}
-        </div>
+            {% include "city-box.njk" %}
 
-        <div class="column is-3">
-            {% set title = "London" %}
+            {% set city = "London" %}
             {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757096-0b0f6cc38c31?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
             {% set minTemp = "2°C" %}
             {% set maxTemp = "8°C" %}
 
-            {% include "day-of-week.njk" %}
-        </div>
+            {% include "city-box.njk" %}
 
-        <div class="column is-3">
-            {% set title = "Berlin" %}
+            {% set linkCity = "berlin" %}
+            {% set city = "Berlin" %}
             {% set weatherSymbol = "https://images.unsplash.com/vector-1774963119527-0bc649ed1009?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
             {% set minTemp = "-1°C" %}
             {% set maxTemp = "4°C" %}
 
-            {% include "day-of-week.njk" %}
-        </div>
+            {% include "city-box.njk" %}
         
     </div>
 
     <div class="columns is-centered">
-       <div class="column is-3">
-            {% set title = "New York" %}
+            {% set city = "New York" %}
             {% set weatherSymbol = "https://images.unsplash.com/vector-1764926757096-0b0f6cc38c31?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
             {% set minTemp = "2°C" %}
             {% set maxTemp = "8°C" %}
 
-            {% include "day-of-week.njk" %}
-        </div>
+            {% include "city-box.njk" %}
 
-        <div class="column is-3">
-            {% set title = "Vancouver" %}
+            {% set city = "Vancouver" %}
             {% set weatherSymbol = "https://images.unsplash.com/vector-1774963119527-0bc649ed1009?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}
             {% set minTemp = "-4°C" %}
             {% set maxTemp = "2°C" %}
 
-            {% include "day-of-week.njk" %}
-        </div>
+            {% include "city-box.njk" %}
 
-        <div class="column is-3">
-            {% set title = "Sydney" %}
+            {% set city = "Sydney" %}
             {% set weatherSymbol = "https://images.unsplash.com/vector-1774963121921-85889f314ea6?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" %}        {% set minTemp = "9°C" %}
             {% set minTemp = "19°C" %}
             {% set maxTemp = "26°C" %}
 
-            {% include "day-of-week.njk" %}
-        </div>
+            {% include "city-box.njk" %}
         
     </div>
 </body>
