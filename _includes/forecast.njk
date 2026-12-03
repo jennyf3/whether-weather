@@ -1,0 +1,50 @@
+<div class="columns mt-6">
+
+    {% set day = "Monday" %}
+    {% set weatherSymbol = monWeatherSymbol %}
+    {% set minTemp = monMinTemp %}
+    {% set maxTemp = monMaxTemp %}
+
+    {% include "day-of-week.njk" %}
+
+    {% set day = "Tuesday" %}
+    {% set weatherSymbol = tueWeatherSymbol %}
+    {% set minTemp = tueMinTemp %}
+    {% set maxTemp = tueMaxTemp %}
+
+    {% include "day-of-week.njk" %}
+    {% set day = "Wednesday" %}
+    {% set weatherSymbol = wedWeatherSymbol %}
+    {% set minTemp = wedMinTemp %}
+    {% set maxTemp = wedMaxTemp %}
+
+    {% include "day-of-week.njk" %}
+
+    {% set day = "Thursday" %}
+    {% set weatherSymbol = thuWeatherSymbol %}
+    {% set minTemp = thuMinTemp %}
+    {% set maxTemp = thuMaxTemp %}
+
+    {% include "day-of-week.njk" %}
+
+    {% set day = "Friday" %}
+    {% set weatherSymbol = friWeatherSymbol %}
+    {% set minTemp = friMinTemp %}
+    {% set maxTemp = friMaxTemp %}
+
+    {% include "day-of-week.njk" %}
+
+    {% set day = "Saturday" %}
+    {% set weatherSymbol = satWeatherSymbol %}
+    {% set minTemp = satMinTemp %}
+    {% set maxTemp = satMaxTemp %}
+
+    {% include "day-of-week.njk" %}
+
+    {% set day = "Sunday" %}
+    {% set weatherSymbol = sunWeatherSymbol %}
+    {% set minTemp = sunMinTemp %}
+    {% set maxTemp = sunMaxTemp %}
+
+    {% include "day-of-week.njk" %}
+</div>
