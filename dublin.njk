@@ -1,0 +1,47 @@
+    {% include "layout.njk" %}
+
+
+    {% set tempRightNow = "5" %}
+    {% set windRightNow = "15" %}
+    {% set city = "dublin" %}
+
+    {% include "city-header.njk" %}   
+
+    {% set maxTemp = "9" %}
+    {% set maxWind = "25" %}
+    {% set city = "dublin" %}
+
+    {% include "city-view.njk" %}
+
+
+    {% set monWeatherSymbol = "rain" %}
+    {% set monMinTemp = "5" %}
+    {% set monMaxTemp = "9" %}
+
+    {% set tueWeatherSymbol = "rain" %}
+    {% set tueMinTemp = "6" %}
+    {% set tueMaxTemp = "9" %}
+
+    {% set wedWeatherSymbol = "cloud" %}
+    {% set wedMinTemp = "4" %}
+    {% set wedMaxTemp = "10" %}
+
+    {% set thuWeatherSymbol = "wind" %}
+    {% set thuMinTemp = "6" %}
+    {% set thuMaxTemp = "10" %}
+
+    {% set friWeatherSymbol = "rain" %}
+    {% set friMinTemp = "8" %}
+    {% set friMaxTemp = "12" %}
+
+    {% set satWeatherSymbol = "cloud" %}
+    {% set satMinTemp = "5" %}
+    {% set satMaxTemp = "8" %}
+
+    {% set sunWeatherSymbol = "sun" %}
+    {% set sunMinTemp = "2" %}
+    {% set sunMaxTemp = "6" %}
+
+    {% include "forecast.njk" %}
+
+
