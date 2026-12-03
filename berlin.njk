@@ -1,94 +1,47 @@
-        {% include "layout.njk" %}
-<body>
-        {% include "nav.njk" %}
-    <div class="columns is-vcentered mb-0">
+    {% include "layout.njk" %}
 
-        <div class="column is-4">
-            <figure class="image">
-                <img class="cloud-logo" src="/images/logo.png" alt="logo">
-            </figure>
-        </div>
 
-        <div class="column is-4 has-text-centered">
-            <h1 class="title is-1">Berlin</h1>
-            <p class="title is-4">Today</p>
-        </div>
+    {% set tempRightNow = "11" %}
+    {% set windRightNow = "12" %}
+    {% set city = "berlin" %}
 
-        <div class="column is-4 has-text-centered has-text-weight-bold">
-            <div class="logo-container">
-                <img class="cloud-logo"src="/images/logo-blank.png" alt="logo">
-                <div class="logo-text has-text-warning">
-                    Right Now
-                    <div class="columns mt-2 has-text-info">
-                        <div class="column is-4">
-                            11°C
-                        </div>
-                        <div class="column is-4">
-                            10km/h
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    {% include "city-header.njk" %}   
 
-    </div>
+    {% set maxTemp = "12" %}
+    {% set maxWind = "15" %}
+    {% set city = "berlin" %}
 
-    <div class="columns is-vcentered is-centered mb-6">
-
-        <div class="column is-3">
-            <div class="box has-background-black has-text-centered">
-                <p class="heading has-text-white">Max Temp</p>
-                <p class="title has-text-white">12°C</p>
-            </div>
-        </div>
-
-        <div class="column is-4">
-            <figure class="image">
-                <img class="image is-rounded" src="/images/berlin.jpg" alt="berlin">
-            </figure>
-        </div>
-
-        <div class="column is-3">
-            <div class="box has-background-black has-text-centered">
-                <p class="heading has-text-white">Max Wind</p>
-                <p class="title has-text-white">15 km/h</p>
-            </div>
-        </div>
-
-    </div>
+    {% include "city-view.njk" %}
 
 
     {% set monWeatherSymbol = "cloud" %}
-    {% set monMinTemp = "6°C" %}
-    {% set monMaxTemp = "11°C" %}
+    {% set monMinTemp = "6" %}
+    {% set monMaxTemp = "11" %}
 
     {% set tueWeatherSymbol = "sun" %}
-    {% set tueMinTemp = "7°C" %}
-    {% set tueMaxTemp = "12°C" %}
+    {% set tueMinTemp = "7" %}
+    {% set tueMaxTemp = "12" %}
 
     {% set wedWeatherSymbol = "sun" %}
-    {% set wedMinTemp = "9°C" %}
-    {% set wedMaxTemp = "14°C" %}
+    {% set wedMinTemp = "9" %}
+    {% set wedMaxTemp = "14" %}
 
     {% set thuWeatherSymbol = "wind" %}
-    {% set thuMinTemp = "6°C" %}
-    {% set thuMaxTemp = "10°C" %}
+    {% set thuMinTemp = "6" %}
+    {% set thuMaxTemp = "10" %}
 
     {% set friWeatherSymbol = "rain" %}
-    {% set friMinTemp = "5°C" %}
-    {% set friMaxTemp = "10°C" %}
+    {% set friMinTemp = "5" %}
+    {% set friMaxTemp = "10" %}
 
     {% set satWeatherSymbol = "cloud" %}
-    {% set satMinTemp = "4°C" %}
-    {% set satMaxTemp = "9°C" %}
+    {% set satMinTemp = "4" %}
+    {% set satMaxTemp = "9" %}
 
     {% set sunWeatherSymbol = "sun" %}
-    {% set sunMinTemp = "3°C" %}
-    {% set sunMaxTemp = "6°C" %}
+    {% set sunMinTemp = "3" %}
+    {% set sunMaxTemp = "6" %}
 
     {% include "forecast.njk" %}
 
 
-        
-</body>
-</html>
