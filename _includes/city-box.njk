@@ -1,20 +1,20 @@
 <div class="column is-3">
-    <a href="/{{linkCity}}/" class="box has-background-warning-light has-text-centered has-text-black">
-        <p class="heading">
+    <a href="/{{city}}/" class="box has-background-warning-light has-text-centered has-text-black">
+        <p class="heading is-capitalized">
             {{ city }}
         </p>
         <figure class="image is-64x64 mx-auto">
             <img
                 class="is-rounded"
-                src="{{weatherSymbol}}"
+                src="/images/{{weatherSymbol}}.png"
                 alt="weather symbol">
         </figure>
         <div class="columns">
             <div class="column">
-                {{minTemp}}
+                {{minTemp}}°C
             </div>
             <div class="column">
-                {{maxTemp}}
+                {{maxTemp}}°C
             </div>
         </div>
     </a>
