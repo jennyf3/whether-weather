@@ -1,0 +1,76 @@
+---
+layout: layout.njk
+title: Dashboard
+script: /js/pages/index.js
+---
+
+        
+    <div class="columns is-vcentered mb-0">
+
+        <div class="column is-4">
+            <img src="/images/logo.png" alt="logo">
+        </div>
+
+        <div class="column is-4 has-text-centered">
+            <h1 class="title is-1">Dashboard</h1>
+            <p class="title is-4">Today</p>
+        </div>
+
+
+    </div>
+
+    <div class="columns is-centered">
+            {% set city = "dublin" %}
+            {% set weatherSymbol = "sun" %}     
+            {% set minTemp = "4" %}
+            {% set maxTemp = "9" %}
+            {% set cityID = "dublin"%}
+
+            {% include "city-box.njk" %}
+
+            {% set city = "london" %}
+            {% set weatherSymbol = "cloud" %}     
+            {% set minTemp = "2" %}
+            {% set maxTemp = "8" %}
+            {% set cityID = "london"%}
+
+            {% include "city-box.njk" %}
+
+            {% set city = "berlin" %}
+            {% set weatherSymbol = "snow" %}     
+            {% set minTemp = "-1" %}
+            {% set maxTemp = "4" %}
+            {% set cityID = "berlin"%}
+
+            {% include "city-box.njk" %}
+        
+    </div>
+
+    <div class="columns is-centered">
+            {% set city = "chicago" %}
+            {% set weatherSymbol = "cloud" %}     
+            {% set minTemp = "2" %}
+            {% set maxTemp = "8" %}
+            {% set cityID = "chicago"%}
+
+            {% include "city-box.njk" %}
+
+            {% set city = "vancouver" %}
+            {% set weatherSymbol = "snow" %}     
+            {% set minTemp = "-4" %}
+            {% set maxTemp = "2" %}
+            {% set cityID = "vancouver"%}
+
+
+            {% include "city-box.njk" %}
+
+            {% set city = "sydney" %}
+            {% set weatherSymbol = "sun" %}     
+            {% set minTemp = "19" %}
+            {% set maxTemp = "26" %}
+            {% set cityID = "sydney"%}
+
+
+            {% include "city-box.njk" %}
+        
+    </div>
