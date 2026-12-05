@@ -1,0 +1,49 @@
+---
+layout: layout.njk
+---
+
+
+    {% set tempRightNow = "25" %}
+    {% set windRightNow = "8" %}
+    {% set city = "sydney" %}
+
+    {% include "city-header.njk" %}   
+
+    {% set maxTemp = "30" %}
+    {% set maxWind = "9" %}
+    {% set city = "sydney" %}
+
+    {% include "city-view.njk" %}
+
+
+    {% set monWeatherSymbol = "sun" %}
+    {% set monMinTemp = "20" %}
+    {% set monMaxTemp = "28" %}
+
+    {% set tueWeatherSymbol = "sun" %}
+    {% set tueMinTemp = "19" %}
+    {% set tueMaxTemp = "27" %}
+
+    {% set wedWeatherSymbol = "cloud" %}
+    {% set wedMinTemp = "16" %}
+    {% set wedMaxTemp = "24" %}
+
+    {% set thuWeatherSymbol = "sun" %}
+    {% set thuMinTemp = "20" %}
+    {% set thuMaxTemp = "28" %}
+
+    {% set friWeatherSymbol = "sun" %}
+    {% set friMinTemp = "17" %}
+    {% set friMaxTemp = "30" %}
+
+    {% set satWeatherSymbol = "sun" %}
+    {% set satMinTemp = "18" %}
+    {% set satMaxTemp = "25" %}
+
+    {% set sunWeatherSymbol = "wind" %}
+    {% set sunMinTemp = "15" %}
+    {% set sunMaxTemp = "20" %}
+
+    {% include "forecast.njk" %}
+
+

@@ -8,12 +8,13 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/images/logo.png">
 
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css">
-
+        href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css">
+      <script src="/js/bulma.js"></script>
     <link rel="stylesheet"
         href="/css/style.css">
 </head>
 <body>
     {% include "nav.njk" %}
+    {{ content | safe }}
 </body>
 </html>
