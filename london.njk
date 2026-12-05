@@ -1,0 +1,47 @@
+---
+layout: layout.njk
+---
+    {% set tempRightNow = "4" %}
+    {% set windRightNow = "12" %}
+    {% set city = "london" %}
+
+    {% include "city-header.njk" %}   
+
+    {% set maxTemp = "7" %}
+    {% set maxWind = "22" %}
+    {% set city = "london" %}
+
+    {% include "city-view.njk" %}
+
+
+    {% set monWeatherSymbol = "cloud" %}
+    {% set monMinTemp = "3" %}
+    {% set monMaxTemp = "7" %}
+
+    {% set tueWeatherSymbol = "rain" %}
+    {% set tueMinTemp = "6" %}
+    {% set tueMaxTemp = "12" %}
+
+    {% set wedWeatherSymbol = "rain" %}
+    {% set wedMinTemp = "4" %}
+    {% set wedMaxTemp = "8" %}
+
+    {% set thuWeatherSymbol = "rain" %}
+    {% set thuMinTemp = "5" %}
+    {% set thuMaxTemp = "11" %}
+
+    {% set friWeatherSymbol = "rain" %}
+    {% set friMinTemp = "9" %}
+    {% set friMaxTemp = "12" %}
+
+    {% set satWeatherSymbol = "cloud" %}
+    {% set satMinTemp = "2" %}
+    {% set satMaxTemp = "8" %}
+
+    {% set sunWeatherSymbol = "cloud" %}
+    {% set sunMinTemp = "2" %}
+    {% set sunMaxTemp = "7" %}
+
+    {% include "forecast.njk" %}
+
+

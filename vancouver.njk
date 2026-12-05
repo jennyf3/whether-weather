@@ -1,0 +1,49 @@
+---
+layout: layout.njk
+---
+
+
+    {% set tempRightNow = "-4" %}
+    {% set windRightNow = "13" %}
+    {% set city = "vancouver" %}
+
+    {% include "city-header.njk" %}   
+
+    {% set maxTemp = "8" %}
+    {% set maxWind = "20" %}
+    {% set city = "vancouver" %}
+
+    {% include "city-view.njk" %}
+
+
+    {% set monWeatherSymbol = "wind" %}
+    {% set monMinTemp = "0" %}
+    {% set monMaxTemp = "5" %}
+
+    {% set tueWeatherSymbol = "sun" %}
+    {% set tueMinTemp = "3" %}
+    {% set tueMaxTemp = "7" %}
+
+    {% set wedWeatherSymbol = "wind" %}
+    {% set wedMinTemp = "-1" %}
+    {% set wedMaxTemp = "9" %}
+
+    {% set thuWeatherSymbol = "snow" %}
+    {% set thuMinTemp = "-2" %}
+    {% set thuMaxTemp = "4" %}
+
+    {% set friWeatherSymbol = "snow" %}
+    {% set friMinTemp = "-2" %}
+    {% set friMaxTemp = "8" %}
+
+    {% set satWeatherSymbol = "cloud" %}
+    {% set satMinTemp = "2" %}
+    {% set satMaxTemp = "9" %}
+
+    {% set sunWeatherSymbol = "sun" %}
+    {% set sunMinTemp = "3" %}
+    {% set sunMaxTemp = "8" %}
+
+    {% include "forecast.njk" %}
+
+

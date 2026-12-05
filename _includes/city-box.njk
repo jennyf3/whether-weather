@@ -13,9 +13,17 @@
             <div class="column">
                 {{minTemp}}°C
             </div>
-            <div class="column">
-                <input type="checkbox" id="fave-{{cityID}}" class="checkbox"/>
-            </div>
+<div class="column">
+<input type="checkbox" id="fave-{{cityID}}" class="is-hidden">
+ 
+<label for="fave-{{cityID}}">
+<img
+id="heart-{{cityID}}"
+src="/images/heart-blank.png"
+alt="Favourite"
+width="24">
+</label>
+</div>
             <div class="column">
                 {{maxTemp}}°C
             </div>
